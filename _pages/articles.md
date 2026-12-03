@@ -19,6 +19,10 @@ redirect_from:
 
 ### I — Statistical Machine Learning and Mixture of Experts
 
+**[P.3]** [The Geometry of Latent Recovery in Gaussian Admixture Models](https://arxiv.org/abs/2612.03267) <br/>
+Under review <br/>
+*__Viet Nguyen__,Nhat Ho* <br/>
+
 **[C.2]** [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468) <br/>
 *Advances in NeurIPS 2026* <br/>
 *__Viet Nguyen__\*, Tuan Minh Pham\*, Thinh Cao\*, Tan Dinh, Huy Nguyen, Nhat Ho\*\*, Alessandro Rinaldo\*\**<br/>
@@ -95,6 +99,10 @@ Under review at ICLR 2027 <br/>
 *Trinh Van Chien, __Viet Nguyen__, Symeon Chatzinotas, Lajos Hanzo*<br/>
 
 ### Preprints
+
+**[P.3]** [The Geometry of Latent Recovery in Gaussian Admixture Models](https://arxiv.org/abs/2612.03267) <br/>
+Under review <br/>
+*__Viet Nguyen__,Nhat Ho* <br/>
 
 **[P.2]** [Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation](https://openreview.net/forum?id=oki4NIsjDJ) <br/>
 Under review at ICLR 2027 <br/>
