@@ -30,6 +30,10 @@ News
 
 <div style="direction: ltr; text-align: left; padding-left: 12px;">
 
+
+<p>
+    [Dec 2026] My new paper <a href="https://arxiv.org/abs/2612.03267">The Geometry of Latent Recovery in Gaussian Admixture Models</a> is now available on arXiv.
+</p>
    <p>
     [Oct 2026] My paper <a href="https://ieeexplore.ieee.org/document/11738791">Quantum Annealing for Resource Allocation in Next-Generation Wireless Communication Networks: A QUBO Modeling Guide</a> was accepted to IEEE Open Journal of the Communications Society. 
   </p>
@@ -74,6 +78,11 @@ IEEE International Symposium on Information Theory (ISIT 2026) <br/>
 
 Selected Preprints
 ======
+
+[The Geometry of Latent Recovery in Gaussian Admixture Models](https://arxiv.org/abs/2612.03267) <br/>
+Under review <br/>
+*__Viet Nguyen__, Nhat Ho*<br/>
+
 [Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation](https://openreview.net/forum?id=oki4NIsjDJ) <br/>
 Under review at ICLR 2027 <br/>
 *__Viet Nguyen__\*, Tung Dao\*, Hoang Ta, Nhat Ho, Tuan Quang Dam* <br/>
