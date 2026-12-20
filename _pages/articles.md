@@ -19,8 +19,8 @@ redirect_from:
 
 ### I — Statistical Machine Learning and Mixture of Experts
 
-**[P.3]** [The Geometry of Latent Recovery in Gaussian Admixture Models](https://arxiv.org/abs/2612.03267) <br/>
-Under review <br/>
+**[P.2]** [The Geometry of Latent Recovery in Gaussian Admixture Models](https://arxiv.org/abs/2612.03267) <br/>
+*Under review* <br/>
 *__Viet Nguyen__,Nhat Ho* <br/>
 
 **[C.2]** [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468) <br/>
@@ -31,14 +31,10 @@ Under review <br/>
 *Under review* <br/>
 *Tuan Minh Pham\*, Thinh Cao\*, __Viet Nguyen__\*, Huy Nguyen, Nhat Ho\*\*, Alessandro Rinaldo\*\**<br/>
 
-**[C.1]** [A Mixture of Experts Vision Transformer for High-Fidelity Surface Code Decoding](https://arxiv.org/abs/2601.12483) <br/>
-*IEEE International Symposium on Information Theory (ISIT) 2026* <br/>
-*__Viet Nguyen__, Manh Hung Nguyen, Hoang Ta, Van Khu Vu, Yeow Meng Chee*<br/>
+### II — Quantum Computing
 
-### II — Quantum Computing and Quantum Error Correction
-
-**[P.2]** [Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation](https://openreview.net/forum?id=oki4NIsjDJ) <br/>
-Under review at ICLR 2027 <br/>
+**[C.3]** [Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation](https://openreview.net/forum?id=oki4NIsjDJ) <br/>
+*ICLR 2027* <br/>
 *__Viet Nguyen__\*, Tung Dao\*, Hoang Ta, Nhat Ho, Tuan Quang Dam* <br/>
 
 **[C.1]** [A Mixture of Experts Vision Transformer for High-Fidelity Surface Code Decoding](https://arxiv.org/abs/2601.12483) <br/>
@@ -53,7 +49,7 @@ Under review at ICLR 2027 <br/>
 *IEEE Open Journal of the Communications Society, 2026* <br/>
 *Nguyen Xuan Tung, Le Tung Giang, Mai Dinh Cong, Pham Dang Anh Duc, __Viet Nguyen__, Trinh Van Chien, Lajos Hanzo*<br/>
 
-### III — Wireless Communications and Sensor Networks
+### III — Wireless Communications
 
 **[J.3]** [Extending network lifespan and securing effective barrier coverage in 3D underwater wireless sensor networks](https://link.springer.com/article/10.1007/s10586-026-06113-w) <br/>
 *Cluster Computing, 2026* <br/>
@@ -71,6 +67,10 @@ Under review at ICLR 2027 <br/>
 <summary><strong>Show all publications by type</strong></summary>
 
 ### Conference Publications
+
+**[C.3]** [Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation](https://openreview.net/forum?id=oki4NIsjDJ) <br/>
+*ICLR 2027* <br/>
+*__Viet Nguyen__\*, Tung Dao\*, Hoang Ta, Nhat Ho, Tuan Quang Dam* <br/>
 
 **[C.2]** [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468) <br/>
 *Advances in NeurIPS 2026* <br/>
@@ -100,13 +100,9 @@ Under review at ICLR 2027 <br/>
 
 ### Preprints
 
-**[P.3]** [The Geometry of Latent Recovery in Gaussian Admixture Models](https://arxiv.org/abs/2612.03267) <br/>
-Under review <br/>
+**[P.2]** [The Geometry of Latent Recovery in Gaussian Admixture Models](https://arxiv.org/abs/2612.03267) <br/>
+*Under review* <br/>
 *__Viet Nguyen__,Nhat Ho* <br/>
-
-**[P.2]** [Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation](https://openreview.net/forum?id=oki4NIsjDJ) <br/>
-Under review at ICLR 2027 <br/>
-*__Viet Nguyen__\*, Tung Dao\*, Hoang Ta, Nhat Ho, Tuan Quang Dam* <br/>
 
 **[P.1]** [Rethinking Multinomial Logistic Mixture of Experts with Sigmoid Gating Function](https://arxiv.org/abs/2602.01466) <br/>
 *Under review* <br/>
