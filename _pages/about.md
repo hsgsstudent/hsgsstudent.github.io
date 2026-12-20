@@ -30,7 +30,9 @@ News
 
 <div style="direction: ltr; text-align: left; padding-left: 12px;">
 
-
+<p>
+[Dec 2026] My paper <a href="https://openreview.net/forum?id=oki4NIsjDJ">Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation</a> was accepted to ICLR 2027. 
+</p>       
 <p>
     [Dec 2026] My new paper <a href="https://arxiv.org/abs/2612.03267">The Geometry of Latent Recovery in Gaussian Admixture Models</a> is now available on arXiv.
 </p>
@@ -68,9 +70,9 @@ Selected Publications
 Advances in NeurIPS 2026 <br/>
 *__Viet Nguyen__\*, Tuan Minh Pham\*, Thinh Cao\*, Tan Dinh, Huy Nguyen, Nhat Ho\*\*, Alessandro Rinaldo\*\**<br/>
 
-[Advanced Quantum Annealing for the Bi-Objective Traveling Thief Problem: An ε-Constraint-Based Approach](https://ieeexplore.ieee.org/document/11435401) <br/>
-IEEE Transactions on Quantum Engineering <br/>
-*__Viet Nguyen__, Nguyen Xuan Tung, Trinh Van Chien, Won-joo Hwang*<br/>
+[Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation](https://openreview.net/forum?id=oki4NIsjDJ) <br/>
+ICLR 2027 <br/>
+*__Viet Nguyen__\*, Tung Dao\*, Hoang Ta, Nhat Ho, Tuan Quang Dam* <br/>
 
 [A Mixture of Experts Vision Transformer for High-Fidelity Surface Code Decoding](https://arxiv.org/abs/2601.12483) <br/>
 IEEE International Symposium on Information Theory (ISIT 2026) <br/>
@@ -83,12 +85,8 @@ Selected Preprints
 Under review <br/>
 *__Viet Nguyen__, Nhat Ho*<br/>
 
-[Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation](https://openreview.net/forum?id=oki4NIsjDJ) <br/>
-Under review at ICLR 2027 <br/>
-*__Viet Nguyen__\*, Tung Dao\*, Hoang Ta, Nhat Ho, Tuan Quang Dam* <br/>
-
 [Rethinking Multinomial Logistic Mixture of Experts with Sigmoid Gating Function](https://arxiv.org/abs/2602.01466) <br/>
-Under review at AISTATS 2027<br/>
+Under review <br/>
 *Tuan Minh Pham\*, Thinh Cao\*, __Viet Nguyen__\*, Huy Nguyen, Nhat Ho\*\*, Alessandro Rinaldo\*\**<br/>
 
 
